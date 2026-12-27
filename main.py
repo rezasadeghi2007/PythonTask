@@ -9,7 +9,7 @@ while True:
         print("just Enter number")
     
 
-for name in range(count):
+for student in range(count):
     while True:             
         name = input("Enter student's name:").strip()
         if name.isdigit():
@@ -48,10 +48,11 @@ average = sum(scores) / len(scores)
 maximum = max(scores)
 minimum = min(scores)
 
+print("=======================================") 
+
 passed = 0    
 failed = 0
 
-    
 for student in students:
     print(student["name"],student["score"],student["situation"])
     
@@ -60,7 +61,7 @@ for student in students:
     else:
         failed += 1
         
-        
+print("=======================================")        
 print(f"number of student:{count}")
 print(f"average:{average}")
 print(f"highest score:{maximum}")
